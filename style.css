@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+
+}
+
+header  {
+    position: absolute;
+    width: 100%;
+}
+
+.logo {
+    margin-left: 100px;
+}
+
+.container {
+    max-width: 1440px;
+    padding: 0 50px;
+    margin: 0 auto;
+}
+
+.header-container {
+    display: flex;
+    margin-top: 33px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.home {
+    width: 100%;
+    
+    height: 100vh;
+}
+
+
+.box {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+}
+
+.elem {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elem-1 {
+    background-image: url(./images/main-1.jpg);
+}
+
+.elem-2 {
+    background-image: url(./images/main-2.png);
+}
+
+.elem-3 {
+    background-image: url(./images/main-3.png);
+}
+
+.incons {
+    gap: 30px;
+    display: flex;
+}
+
+.content {
+    color: #FFFFFF;
+    position: absolute;
+    left: 50%;
+    font-weight: 300;
+    font-family: "Raleway", sans-serif;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    justify-content: center;
+
+    a {
+        color: white;
+        text-decoration: none;
+        margin-top: 20px;
+        text-transform: uppercase;
+        font-size: 16px;
+        font-weight: 300;
+    }
+}
+
+.collection {
+    font-size: 46px;
+}
+
+.content div{
+    margin-top: 20px;
+    background-color: #FFFFFF;
+    width: 120px;
+    height: 1px;
+}
+
+main {}
+
+.categories {
+    font-size: 36px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 300;
+    margin-top: 100px;
+    color: black;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.card {
+    display: flex;
+    align-items: end;
+}
+
+.card1 {
+    background-image: url(./images/category-1.png);
+    background-size: cover;
+    height: 450px;
+    width: 323.75px;
+}
+
+.card2 {
+    background-image: url(./images/category-2.png);
+    background-size: cover;
+    height: 450px;
+    width: 323.75px;
+}
+
+.card3 {
+    background-image: url(./images/category-3.png);
+    background-size: cover;
+    height: 450px;
+    width: 323.75px;
+}
+
+.card4 {
+    background-image: url(./images/category-4.png);
+    background-size: cover;
+    height: 450px;
+    width: 323.75px;
+}
+
+.text {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    text-align: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #E0BEA2BF;
+    opacity: 2.5;
+    font-family: "Raleway", sans-serif;
+    color: #FFFFFF;
+    font-size: 20px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    align-items: center;
+    justify-content: center;
+
+    h1 {
+        font-size: 36px;
+        font-family: "Raleway", sans-serif;
+        font-weight: 300;
+    }
+}
+
+.inputs-box {
+    display: flex;
+    margin-top: 50px;
+    flex-direction: column;
+    width: 600px;
+    
+    p {
+        text-align: center;
+        font-family: "Raleway", sans-serif;
+        margin-top: 20px;
+        font-size: 16px;
+        font-weight: 200;
+    }
+}
+
+input {
+    margin-top: 20px;
+    width: 600px;
+    height: 50px;
+    text-align: center;
+    font-size: 16px;
+}
+
+footer {
+    margin-top: 100px;
+    height: 150px;
+}
+
+.submit {
+    text-transform: uppercase;
+    background-color: #E0BEA2;
+    font-family: "Raleway", sans-serif;
+    border: none;
+    color: white;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.email {
+    border: 0.5px #252525 solid;
+    font-family: "Raleway", sans-serif;
+    color: #25252580;
+    font-size: 16px;
+    font-weight: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.informations {
+    display: flex;
+    gap: 190px;   
+}
+
+.contents {
+    display: flex;
+    flex-direction: column;
+
+    a {
+        text-decoration: none;
+        color: #252525;
+        font-weight: 200;
+    }
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 300;
+    color: #252525;
+}
+
+.titles1 {
+    margin-top: 20px;
+}
+
+.titles2 {
+    margin-top: 10px;
+}
+
+.icons_contact {
+    display: flex;
+    gap: 11px;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+
+.contant_text {
+    margin-top: 10px;
+    color: #252525;
+    font-weight: 200;
+}
